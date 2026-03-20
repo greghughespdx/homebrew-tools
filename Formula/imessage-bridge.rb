@@ -12,7 +12,7 @@ class ImessageBridge < Formula
   end
 
   service do
-    run [Formula["python@3"].opt_bin/"python3", opt_bin/"imessage-bridge", "--port", "8432"]
+    run ["/usr/bin/python3", opt_bin/"imessage-bridge", "--port", "8432"]
     keep_alive true
     log_path var/"log/imessage-bridge.log"
     error_log_path var/"log/imessage-bridge.log"
