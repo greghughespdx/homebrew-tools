@@ -2,7 +2,7 @@ class ImessageBridge < Formula
   desc "Lightweight iMessage bridge for AI assistants - reads chat.db, sends via AppleScript"
   homepage "https://github.com/greghughespdx/imessage-bridge"
   url "https://github.com/greghughespdx/imessage-bridge/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+  sha256 "61b9df2ad5a9dd92bc0ad9a0d4ba086fabc77bc52ffd0ac30b2eb1ec16f9e25d"
   license "MIT"
 
   depends_on :macos
